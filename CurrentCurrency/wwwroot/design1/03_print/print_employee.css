@@ -1,0 +1,507 @@
+﻿html {
+    margin: 0px;
+    padding: 0px;
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+    height: 100%;
+    width: 100%;
+}
+
+.allpage {
+}
+
+page[size="A4"] {
+    font-size: 8pt;
+    background: white;
+    width: 210mm;
+    height: 297mm;
+    display: block;
+}
+
+.printbar {
+    width: 100%;
+    float: right;
+}
+
+    .printbar .btn {
+        background-color: #8e44ad;
+        border-color: #8e44ad;
+        color: #fff;
+    }
+
+.page-container {
+    border: 1px solid #000;
+    display: block;
+    top: 2cm;
+    bottom: 2cm;
+    left: 1cm;
+    right: 1cm;
+    font-family: Arial;
+    float: left;
+    position: relative;
+    width: calc(100% - 2cm);
+}
+
+.pagefooter {
+    width: 100%;
+    font-size: 6pt;
+    margin-bottom: -12px;
+    float: left;
+}
+
+    .pagefooter .description {
+        float: left;
+        text-align: left;
+    }
+
+    .pagefooter .formno {
+        float: right;
+        text-align: left;
+    }
+
+img.personsignature {
+    height: 40px;
+    max-width:98%;
+}
+
+@media print {
+    body, page[size="A4"] {
+        box-shadow: 0;
+    }
+
+    .page-break {
+        display: block;
+        page-break-before: auto;
+    }
+    .hidden-print {
+        display: none !important;
+    }
+}
+
+@page {
+    size: auto A4 portrait;
+    font-family: Arial;
+    margin: 0px;
+    padding: 0px;
+    font-size: 8pt;
+}
+
+
+
+@media print {
+    #Header, #Footer {
+        display: none !important;
+    }
+
+    .row {
+        width: 100%;
+    }
+}
+
+.col-print-1, .col-print-1-5, .col-print-2, .col-print-3, .col-print-4, .col-print-5, .col-print-6, .col-print-7, .col-print-8, .col-print-9, .col-print-10, .col-print-11, .col-print-12 {
+    position: relative;
+    min-height: 1px;
+    float: left;
+    height: 100%;
+}
+
+.col-print-1 {
+    width: 8%;
+}
+
+.col-print-1-5 {
+    width: 12%;
+}
+
+.col-print-2 {
+    width: 16%;
+}
+
+.col-print-3 {
+    width: 25%;
+}
+
+.col-print-4 {
+    width: 33%;
+}
+
+.col-print-5 {
+    width: 42%;
+}
+
+.col-print-6 {
+    width: 50%;
+}
+
+.col-print-7 {
+    width: 58%;
+}
+
+.col-print-8 {
+    width: 66%;
+}
+
+.col-print-9 {
+    width: 75%;
+}
+
+.col-print-10 {
+    width: 83%;
+}
+
+.col-print-11 {
+    width: 92%;
+}
+
+.col-print-12 {
+    width: 100%;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.center-block {
+    margin: 0px auto;
+}
+
+.pull-left {
+    float: left;
+}
+
+.pull-right {
+    float: right;
+}
+
+
+.bottom-border {
+    border-bottom: 1px solid #000;
+    display: table;
+    width: 100%;
+}
+
+.left-border {
+    border-left: 1px solid #000;
+    margin-left: -1px;
+    display: table;
+    height: 100%;
+}
+
+.right-border {
+    border-right: 1px solid #000;
+    margin-right: -1px;
+    display: table;
+    height: 100%;
+}
+
+.top-border {
+    border-top: 1px solid #000;
+    margin-top: -1px;
+    display: table;
+    width: 100%;
+}
+
+.headtitle {
+    min-width: 10px;
+    float: right;
+    margin-top: -15px;
+    font-size: 10px;
+    width: auto;
+}
+
+.pagetitle {
+    width: 100%;
+    height: 80px;
+    line-height: 80px;
+    border-bottom: 1px solid #000;
+}
+
+    .pagetitle .logo {
+        text-align: center;
+        border-right: 1px solid #000;
+        height: 100%;
+    }
+
+        .pagetitle .logo img {
+            margin-top: 20px;
+            height: 40px;
+        }
+
+    .pagetitle .title {
+        font-size: 18px;
+        font-weight: bold;
+        text-align: center;
+    }
+
+
+.detail {
+    width: 100%;
+}
+
+    .detail .section {
+        width: 100%;
+        display: table;
+        border-bottom: 1px solid #000;
+        margin-bottom: -1px;
+    }
+
+        .detail .section.fullbackground {
+            background-color: #ccc;
+            border-top: 1px solid #000;
+        }
+
+        .detail .section:first-child .row.titlerow {
+            margin-top: 0;
+            border-top: none;
+        }
+
+        .detail .section h3 {
+            text-align: left;
+            margin: 0px;
+            padding-left: 5px;
+        }
+
+
+        .detail .section.signature .row .column {
+            width: 100px;
+        }
+
+        .detail .section.signature .row .data {
+            width: calc(100% - 110px);
+        }
+
+        .detail .section .row {
+            width: 100%;
+            min-height: 25px;
+            height: auto;
+            line-height: 25px;
+            overflow: hidden;
+        }
+
+
+            .detail .section .row.titlerow {
+                border-bottom: 1px solid #000;
+                border-top: 1px solid #000;
+                height: 30px;
+                line-height: 30px;
+                background-color: #ccc;
+            }
+
+                .detail .section .row.titlerow .title {
+                }
+
+            .detail .section .row .title {
+                font-size: 10pt;
+                font-weight: bold;
+                padding-left: 5px;
+                width: 100%;
+                display: inline-block;
+                height: 30px;
+                line-height: 30px;
+            }
+
+            .detail .section .row .subtitle {
+                padding-left: 5px;
+                font-style: italic;
+            }
+
+            .detail .section .row .column,
+            .detail .section .row .empty-column {
+                width: 215px;
+                padding-left: 5px;
+                font-weight: bold;
+                float: left;
+                line-height: 27px;
+                min-height: 25px;
+            }
+
+            .detail .section .row .empty-column {
+                height: 100%;
+            }
+
+            .detail .section .row .column.autocolumn {
+                width: auto !important;
+            }
+
+            .detail .section .row .column.afterempty::after {
+                content: "" !important;
+                float: right !important;
+            }
+
+            .detail .section .row .column::after {
+                content: ":";
+                float: right;
+                text-indent: -5px;
+            }
+
+            .detail .section .row .column.autocolumn::after {
+                margin-left: 5px !important;
+                float: none;
+            }
+
+            .detail .section .row .data {
+                width: calc(100% - 225px);
+                float: left;
+                max-height: 60px;
+                padding-left: 5px;
+            }
+
+                .detail .section .row .data.split {
+                    padding-left: 5px;
+                }
+
+                    .detail .section .row .data.split .box {
+                        float: left;
+                        margin-left: 3px;
+                        margin-right: 3px;
+                    }
+
+                    .detail .section .row .data.split .column {
+                        text-indent: 0px;
+                    }
+
+                    .detail .section .row .data.split span {
+                        text-indent: 0px;
+                        float: left;
+                        width: 70px;
+                    }
+
+            .detail .section .row.large,
+            .detail .section .row.large .data {
+                min-height: 125px !important;
+                line-height: 12pt;
+            }
+
+            .detail .section .row.medium,
+            .detail .section .row.medium .data {
+                height: 60px !important;
+            }
+
+            .detail .section .row.info .title {
+                width: 75%;
+            }
+
+            .detail .section .row.info .column {
+                width: calc(25% - 10px);
+                float: right;
+                font-size: 7pt !important;
+            }
+
+                .detail .section .row.info .column:after {
+                    content: "";
+                }
+
+            .detail .section .row .box {
+                border: 1px solid #000;
+                height: 15px;
+                width: 15px;
+                text-align: center;
+                margin-top: 5px;
+                margin-bottom: 5px;
+            }
+
+                .detail .section .row .box .checkmark {
+                    line-height: 15px;
+                    margin: 0px;
+                    width: 100%;
+                    float: left;
+                }
+
+                    .detail .section .row .box .checkmark:before {
+                        content: "\2713";
+                        font-weight: bold;
+                        margin: 0px;
+                        margin-left: -5px;
+                    }
+
+            .detail .section .row.boxrow .box, .detail .section .row.boxrow span {
+                margin-left: 5px !important;
+                float: left;
+            }
+
+                .detail .section .row.boxrow .box .checkmark {
+                    margin-left: 2px !important;
+                }
+
+            .detail .section .row .inlinebox {
+                display: flex;
+            }
+
+            .detail .section .row .boxcolumn {
+                display: flex;
+            }
+
+                .detail .section .row .boxcolumn span {
+                    width: 80px;
+                }
+
+                .detail .section .row .boxcolumn .box {
+                    margin-right: 10px;
+                }
+
+
+    .detail.applicant .section .row.medium, .detail.applicant .section .row.medium .data {
+        height: 30px !important;
+    }
+
+
+    .detail.referance .section.signature {
+        height: 56px;
+    }
+
+        .detail.referance .section.signature .column {
+            width: 100%;
+        }
+
+            .detail.referance .section.signature .column::after {
+                content: "";
+            }
+
+    .detail.employeerequisition .section .split {
+        padding-top: 10px;
+    }
+
+
+        .detail.employeerequisition .section .split .row {
+            width: 50%;
+            float: left;
+        }
+
+
+    .detail.employeerequisition .section .row .column, .detail.employeerequisition .section .row .empty-column {
+        width: 215px;
+    }
+
+    .detail.employeerequisition .section .row.boxrow .column {
+        width: 290px;
+    }
+
+        .detail.employeerequisition .section .row.boxrow .column::after {
+            content: "";
+            text-indent: 0px;
+        }
+
+    .detail.employeerequisition .section.signature .row {
+        border-bottom: 1px solid #000;
+    }
+
+        .detail.employeerequisition .section.signature .row:last-child {
+            border-bottom: none;
+        }
+    .detail.sideinterest .section .row .data{
+    }
+    .detail.sideinterest .section .row .data .linedesc {
+        line-height:10pt!important;
+    }
+    .detail.sideinterest .section:first-child .row,
+    .detail.sideinterest .section:first-child .row .data,
+    .detail.sideinterest .section:first-child .row .column{
+        line-height:20px!important;
+        height:20px;
+        min-height:20px;
+    }

@@ -1,0 +1,181 @@
+﻿header {
+    background: rgba(255, 255, 255, 0.5) none repeat scroll 0 0;
+    padding: 10px;
+}
+
+    header .logo {
+        width: 15%;
+    }
+
+        header .logo .kvks {
+            width: 135px;
+            margin-top: 15px;
+            float: right;
+        }
+
+        header .logo .mv {
+            width: 175px;
+        }
+
+    header .title {
+        color: #337ab7;
+        width: 68%;
+        float: left;
+    }
+
+        header .title h3 {
+            width: 100%;
+        }
+
+#meetingdetail {
+    width: 96%;
+    min-height: 96%;
+    left: 3%;
+    top: 2%;
+}
+
+    #meetingdetail .detaillogo {
+        height: 67px;
+    }
+
+    #meetingdetail .modal-dialog {
+        width: 100%;
+        height: 97%;
+    }
+
+    #meetingdetail .modal-content, #meetingdetail .modal-body {
+        width: 100%;
+        height: 100%;
+    }
+
+    #meetingdetail .modal-dialog .closebutton {
+        line-height: 57px;
+    }
+
+        #meetingdetail .modal-dialog .closebutton i {
+            font-size: 40px;
+            line-height: 57px;
+        }
+
+.table > thead > tr > th, .table > thead > tr > td, .table > tbody > tr > th, .table > tbody > tr > td, .table > tfoot > tr > th, .table > tfoot > tr > td {
+    padding: 5px;
+}
+
+#meetingcard {
+    width: 100%;
+    border-bottom: 1px solid #ccc;
+    padding: 10px;
+    float: left;
+    min-height: 100px;
+    vertical-align: middle;
+}
+
+    #meetingcard h2 {
+        color: #29b4b6;
+        margin: 0px;
+        padding-bottom: 10px;
+        font-weight: bold;
+        text-align: center;
+    }
+
+    #meetingcard h3 {
+        color: #29b4b6;
+        margin: 0px;
+        padding-bottom: 10px;
+    }
+
+    #meetingcard .divtime {
+        font-size: 30px;
+        width: 15%;
+        line-height: 30px;
+        text-align: center;
+        color: #29b4b6;
+        float: left;
+    }
+
+    #meetingcard .userinfo {
+        height: 75px;
+        width: 85%;
+        float: left;
+    }
+
+        #meetingcard .userinfo .picture {
+            height: 75px;
+            width: 10%;
+            float: left;
+        }
+
+            #meetingcard .userinfo .picture img {
+                height: 75px;
+                width: auto;
+                float: left;
+            }
+
+        #meetingcard .userinfo .generalinfo {
+            padding: 0px;
+            margin-left: 4%;
+            width: 86%;
+            float: left;
+        }
+
+            #meetingcard .userinfo .generalinfo h5 {
+                font-size: 15px;
+                padding: 0px;
+                margin: 0px;
+                font-weight: bold;
+            }
+
+            #meetingcard .userinfo .generalinfo .personal, #meetingcard .userinfo .generalinfo .contact {
+                font-size: 12px;
+                width: 50%;
+                float: left;
+            }
+
+
+            #meetingcard .userinfo .generalinfo span {
+                float: left;
+                width: 100%;
+            }
+
+.roomlist {
+    width: 100%;
+    height: 100%;
+    float: left;
+}
+
+.roomitem {
+    padding: 5%;
+    width: 100%;
+    text-align: center;
+    float: left;
+    border: 1px solid #ccc;
+    background-color: rgba(255,255,255,0.5);
+    margin-bottom: 5%;
+    color: #fff;
+}
+
+    .roomitem a, .roomitem span {
+        color: #fff;
+        float: left;
+        line-height: 45px;
+        width: 100%;
+    }
+
+    .roomitem .fa {
+        font-size: 30px;
+        line-height: 45px;
+    }
+
+@media (min-width: 768px) {
+    .roomitem {
+        width: 40%;
+        margin: 5%;
+    }
+}
+
+@media (min-width: 992px) {
+    .roomitem {
+        width: 40%;
+        margin: 5%;
+    }
+}

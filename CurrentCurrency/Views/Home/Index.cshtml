@@ -1,0 +1,409 @@
+﻿@model IEnumerable<CurrencyModel>
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "Güncel Kurlar";
+}
+<script src="~/assets/js/10_Profile.js"></script>
+<script src="//code.jquery.com/jquery-1.12.4.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.18.1/moment.min.js"></script>
+<script src="~/assetss1/js/pages/crud/datatables/extensions/buttons.js"></script>
+<script src="~/lib/assetss/js/pages/crud/datatables/extensions/buttons.js"></script>
+<link rel="stylesheet" href="//cdn.datatables.net/1.13.4/css/jquery.dataTables.min.css" />
+<script src="//cdn.datatables.net/1.13.4/js/jquery.dataTables.min.js"></script>
+<script src="https://cdn.datatables.net/select/1.6.2/js/dataTables.select.min.js"></script>
+<script src="~/assets/js/datatables.checkboxes.js"></script>
+<link href="~/assetss1/css/datatables.checkboxes.css" rel="stylesheet" />
+<script src="~/assetss1/js/datatables.checkboxes.js"></script>
+<script src="~/lib/jquery/dist/datatables.checkboxes.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700&subset=latin,latin-ext" />
+
+<script src="https://unpkg.com/bootstrap-table@1.18.2/dist/extensions/filter-control/bootstrap-table-filter-control.min.js"></script>
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jszip/2.5.0/jszip.min.js"></script>
+<script type="text/javascript" src="https://cdn.rawgit.com/bpampuch/pdfmake/0.1.24/build/pdfmake.min.js"></script>
+<script type="text/javascript" src="https://cdn.rawgit.com/bpampuch/pdfmake/0.1.24/build/vfs_fonts.js"></script>
+<script type="text/javascript" src="https://cdn.datatables.net/buttons/1.2.4/js/buttons.html5.min.js"></script>
+<script type="text/javascript" src="https://cdn.datatables.net/buttons/1.2.1/js/buttons.print.min.js"></script>
+<script src="https://unpkg.com/bootstrap-table@1.19.1/dist/bootstrap-table.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chosen/1.8.6/chosen.jquery.min.js"></script>
+<script src="https://unpkg.com/bootstrap-table@1.19.1/dist/extensions/auto-refresh/bootstrap-table-auto-refresh.min.js"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/jszip/2.5.0/jszip.min.js"></script>
+<script src="//cdn.rawgit.com/bpampuch/pdfmake/0.1.18/build/pdfmake.min.js"></script>
+<script src="//cdn.rawgit.com/bpampuch/pdfmake/0.1.18/build/vfs_fonts.js"></script>
+<script src="https://unpkg.com/bootstrap-table@1.19.1/dist/bootstrap-table.min.js"></script>
+<script src="https://unpkg.com/bootstrap-table@1.19.1/dist/extensions/auto-refresh/bootstrap-table-auto-refresh.min.js"></script>
+<script type="text/javascript" src="http://code.jquery.com/jquery-latest.min.js"></script>
+<script src="//cdn.datatables.net/1.10.13/js/jquery.dataTables.min.js"></script>
+<script src="//cdn.datatables.net/buttons/1.2.4/js/dataTables.buttons.min.js"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/jszip/2.5.0/jszip.min.js"></script>
+<script src="//cdn.rawgit.com/bpampuch/pdfmake/0.1.18/build/pdfmake.min.js"></script>
+<script src="//cdn.rawgit.com/bpampuch/pdfmake/0.1.18/build/vfs_fonts.js"></script>
+<script src="//cdn.datatables.net/buttons/1.2.4/js/buttons.html5.min.js"></script>
+<script src="//cdn.datatables.net/buttons/1.2.4/js/buttons.print.min.js"></script>
+<script src="//cdn.datatables.net/buttons/1.2.4/js/buttons.colVis.min.js"></script>
+<link href="//cdn.datatables.net/1.10.13/css/jquery.dataTables.min.css" rel=" stylesheet" />
+<link href="//cdn.datatables.net/buttons/1.2.4/css/buttons.dataTables.min.css" rel=" stylesheet" />
+
+<link rel="stylesheet" href="https://cdn.datatables.net/1.13.4/css/jquery.dataTables.css" />
+
+<script src="https://cdn.datatables.net/1.13.4/js/jquery.dataTables.js"></script>
+
+<script src="~/assets/05_plugin/07_datatables.js"></script>
+<link href="~/assets/05_plugin/07_datatables.bootstrap.css" rel="stylesheet" />
+<link href="~/assets/05_plugin/07_datatables_min.css" rel="stylesheet" />
+
+<script src="~/assets/js/bootstrap-table.min.js"></script>
+<script src="~/assets/js/bootstrap-table-auto-refresh.min.js"></script>
+<script src="~/assets/js/bootstrap-table.min.js"></script>
+<script src="~/assets/js/bootstrap-table.js"></script>
+<script src="~/assets/js/bootstrap-table_tr.js"></script>
+<link href="~/assets/js/bootstrap-table-filter-control.css" rel="stylesheet" />
+<script src="~/assets/js/bootstrap-table-filter-control.js"></script>
+<script src="~/assets/js/bootstrap-table-mobile.js"></script>
+<link href="~/assets/js/bootstrap-table-sticky-header.css" rel="stylesheet" />
+
+<script src="~/assetss/js/dataTables.checkboxes.js"></script>
+
+
+<link rel="stylesheet" href="hhttps://cdn.datatables.net/1.13.4/css/jquery.dataTables.min.css" />
+
+<link rel="stylesheet" href="hhttps://cdn.datatables.net/select/1.6.2/css/select.dataTables.min.css" />
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+
+<link href="https://unpkg.com/bootstrap-table@1.19.1/dist/bootstrap-table.min.css" rel="stylesheet" />
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" />
+<script src="~/lib/jquery/dist/scripts.bundle.js"></script>
+<script src="~/assets/js/general.js"></script>
+<script src="~/assets/js/dashboard.js"></script>
+<script src="~/assets/js/dashboard2.js"></script>
+<script src="~/lib/assetss/js/pages/ajaxprocess.js"></script>
+<link href="~/lib/assetss/css/07_datatables_bootstrap.css" rel="stylesheet" />
+<link href="~/lib/assetss/css/07_datatables_min.css" rel="stylesheet" />
+<link href="~/lib/assetss/css/datatables.bundle.rtl.css" rel="stylesheet" />
+<link href="~/lib/assetss/css/datatables.bundle.css" rel="stylesheet" />
+<link href="~/lib/assetss/css/datatables.checkboxes.css" rel="stylesheet" />
+<script src="~/assets/js/datatables.bundle.js"></script>
+<link href="~/lib/assetss/plugins/global/plugins.bundle.css" rel="stylesheet" />
+<link href="~/lib/assetss/media/logos/favicons/manifest.json" />
+<script src="~/assets/plugin/kvkgrid/table-export.js"></script>
+<script src="~/assets/plugin/kvkgrid/table-export-plugin.js"></script>
+<link href="~/assets/css/adminlte.min.css" rel="stylesheet" />
+<link href="~/assets/css/adminlte.css" rel="stylesheet" />
+<link href="~/assets/05_plugin/07_daterangepicker.css" rel="stylesheet" />
+<script src="~/assets/05_plugin/07_daterangepicker.js"></script>
+<link href="https://unpkg.com/bootstrap-table@1.18.2/dist/bootstrap-table.min.css" rel="stylesheet">
+
+<script src="https://unpkg.com/bootstrap-table@1.18.2/dist/bootstrap-table.min.js"></script>
+<script src="https://unpkg.com/bootstrap-table@1.18.2/dist/extensions/filter-control/bootstrap-table-filter-control.min.js"></script>
+<script src="~/lib/jquery/dist/datatables.checkboxes.js"></script>
+<script src="~/assets/js/datatables.checkboxes.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700&subset=latin,latin-ext" />
+
+
+<link href="https://unpkg.com/bootstrap-table@1.19.1/dist/bootstrap-table.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<script src="https://unpkg.com/bootstrap-table@1.19.1/dist/bootstrap-table.min.js"></script>
+
+<script src="https://unpkg.com/bootstrap-table@1.19.1/dist/extensions/auto-refresh/bootstrap-table-auto-refresh.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chosen/1.8.6/chosen.jquery.min.js"></script>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-111121915-3"></script>
+
+<link href="https://unpkg.com/bootstrap-table@1.18.2/dist/bootstrap-table.min.css" rel="stylesheet">
+
+<script src="https://unpkg.com/bootstrap-table@1.18.2/dist/bootstrap-table.min.js"></script>
+<script src="https://unpkg.com/bootstrap-table@1.18.2/dist/extensions/filter-control/bootstrap-table-filter-control.min.js"></script>
+
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+
+<link href="https://unpkg.com/bootstrap-table@1.19.1/dist/bootstrap-table.min.css" rel="stylesheet" />
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700&subset=latin,latin-ext" />
+<script src="~/assets/js/file_manager.js"></script>
+<script src="~/assets/js/tableexport.js"></script>
+<script src="~/assets/js/tableexport.min.js"></script>
+<script src="~/assets/js/kvkgrid.js"></script>
+<script src="~/assets/js/kvkgrid.min.js"></script>
+<script src="~/assets/js/widget.js"></script>
+<script src="~/assets/js/globalscripts.js"></script>
+<script src="~/assets/js/datatables.checkboxes.js"></script>
+<script src="~/lib/assetss/js/pages/crud/forms/widgets/bootstrap-multipleselectsplitter.js"></script>
+<script src="~/lib/assetss/js/pages/crud/forms/widgets/bootstrap-maxlength.js"></script>
+<script src="~/lib/assetss/js/pages/crud/forms/widgets/bootstrap-daterangepicker.js"></script>
+<script src="~/lib/assetss/js/pages/crud/forms/widgets/bootstrap-datetimepicker.js"></script>
+<script src="~/lib/assetss/js/pages/crud/forms/widgets/bootstrap-datepicker.js"></script>
+<link href="~/assets/css/adminlte.min.css" rel="stylesheet" />
+<link href="~/assets/css/adminlte.css" rel="stylesheet" />
+<link href="~/assets/css/icon.css" rel="stylesheet" />
+<link href="~/assets/css/style.bundle.css" rel="stylesheet" />
+<link href="~/assets/css/datatables.bundle.rtl.css" rel="stylesheet" />
+<link href="~/assets/css/datatables.bundle.css" rel="stylesheet" />
+<link href="~/assets/css/font-awesome.min.css" rel="stylesheet" />
+<link href="~/assets/css/font-awesome.css" rel="stylesheet" />
+<script src="~/lib/assetss/js/pages/crud/datatables/extensions/responsive.js"></script>
+
+<script src="//cdn.datatables.net/plug-ins/1.13.4/sorting/natural.js"></script>
+<script src="//cdn.datatables.net/plug-ins/1.13.4/sorting/custom-data-source/dom-checkbox.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.18.1/moment.min.js"></script>
+
+<script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+
+<div class="text-center">
+    <h1 class="display-4">@ViewData["Title"]</h1>
+</div>
+<div class="box-tools pull-right" style="padding:inherit">
+    <button type="submit" class="btn btn-primary btn-lg active" id="insertCurrency"> Verileri Güncelle </button>
+</div>
+<div class="table-responsive full-width">
+    <table class="table table-striped table-bordered table-hover dataTable" id="currencyTable"
+           data-show-columns="true"
+           data-filter-control="true">
+            <thead>
+            <tr>
+                        <th class="col-md-1"> Tarih</th>
+                        <th class="col-md-1"> ForexBuyingUSD</th>
+                        <th class="col-md-2" >ForexBuyingEUR </th>
+                        <th class="col-md-2"> ForexBuyingGBP</th>
+                        <th class="col-md-2"> ForexBuyingCNY</th>
+                        <th class="col-md-1"> ForexSellingUSD</th>
+                        <th class="col-md-2" >ForexSellingEUR </th>
+                        <th class="col-md-2"> ForexSellingGBP</th>
+                        <th class="col-md-2"> ForexSellingCNY</th>
+                        <th class="col-md-1"> BanknoteBuyingUSD</th>
+                        <th class="col-md-1"> BanknoteBuyingEUR </th>
+                        <th class="col-md-1"> BanknoteBuyingGBP </th>
+                        <th class="col-md-1"> BanknoteBuyingCNY </th>
+                        <th class="col-md-1"> BanknoteSellingUSD </th>
+                        <th class="col-md-1"> BanknoteSellingEUR </th>
+                        <th class="col-md-1"> BanknoteSellingGBP </th>
+                        <th class="col-md-1"> BanknoteSellingCNY </th>
+                </tr>
+            </thead>
+            @if (Model != null)
+            {
+                <tbody>
+                    @foreach (var q in Model)
+                    {
+                    <tr>
+                            <td>@q._Date.ToString("dd.MM.yyyy")</td>
+                            <td>@Html.DisplayFor(model => q.ForexBuyingUSD)</td>
+                            <td>@Html.DisplayFor(model => q.ForexBuyingEUR)</td>
+                            <td>@Html.DisplayFor(model => q.ForexBuyingGBP)</td>
+                            <td>@Html.DisplayFor(model => q.ForexBuyingCNY)</td>
+                            <td>@Html.DisplayFor(model => q.ForexSellingUSD)</td>
+                            <td>@Html.DisplayFor(model => q.ForexSellingEUR)</td>
+                            <td>@Html.DisplayFor(model => q.ForexSellingGBP)</td>
+                            <td>@Html.DisplayFor(model => q.ForexSellingCNY)</td>
+                            <td>@Html.DisplayFor(model => q.BanknoteBuyingUSD)</td>
+                            <td>@Html.DisplayFor(model => q.BanknoteBuyingEUR)</td>
+                            <td>@Html.DisplayFor(model => q.BanknoteBuyingGBP)</td>
+                            <td>@Html.DisplayFor(model => q.BanknoteBuyingCNY)</td>
+                            <td>@Html.DisplayFor(model => q.BanknoteSellingUSD)</td>
+                            <td>@Html.DisplayFor(model => q.BanknoteSellingEUR)</td>
+                            <td>@Html.DisplayFor(model => q.BanknoteSellingGBP)</td>
+                            <td>@Html.DisplayFor(model => q.BanknoteSellingCNY)</td>
+                        </tr>
+            }
+                </tbody>
+            }
+        </table>
+	</div>
+@*<div class="table-responsive full-width">
+    <table class="table table-striped table-bordered table-hover dataTable" id="currencyTable">
+        <thead>
+            <tr>
+                <th>ForexBuyingUSD</th>
+                <th>ForexBuyingEUR</th>
+                <th>ForexBuyingGBP</th>
+                <th>ForexBuyingCNY</th>
+                <th>ForexSellingUSD</th>
+                <th>ForexSellingEUR</th>
+                <th>ForexSellingGBP</th>
+                <th>ForexSellingCNY</th>
+                <th>BanknoteBuyingUSD</th>
+                <th>BanknoteBuyingEUR</th>
+                <th>BanknoteBuyingGBP</th>
+                <th>BanknoteBuyingCNY</th>
+                <th>BanknoteSellingUSD</th>
+                <th>BanknoteSellingEUR</th>
+                <th>BanknoteSellingGBP</th>
+                <th>BanknoteSellingCNY</th>
+            </tr>
+        </thead>
+    </table>
+</div>*@
+<script type="text/javascript">
+    $('#insertCurrency').on("click", function (e) {
+            $.ajax({
+                type: "POST",
+                url: "/Home/InsertCurrency",
+                data: null,
+                dataType: "json",
+                contentType: "application/json; charset=utf-8",
+                dataType: "json",
+                success: function (data, textStatus, jqXHR) {
+                if (data.succeed) {
+                    swal({ text: data.message, });
+                    window.location = '/Home/Index';
+                }
+                else {
+                    $('#insertCurrency').prop('disabled', false);
+                    swal({ text: data.message,});
+                }
+            },
+            error: function (data, textStatus, errorThrown) {
+                $('#insertCurrency').prop('disabled', false);
+                swal({ text: data.message, });
+            }
+           })
+        });
+    var currencyTable;
+    currencyTable = $('#currencyTable').dataTable().fnDestroy();
+$("#currencyTable").DataTable({
+    responsive: true,
+    autoWidth: false,
+    destroy: true,
+    //ajax: {
+    //    url: '/Home/GetAllCurrencyData',
+    //    type: 'POST',
+    //    datatype: 'json',
+    //    dataSrc: ""
+    //},
+    //columns: [
+    //        { data: 'ForexBuyingUSD'  filterControl: 'select'},
+    //        { data: 'ForexBuyingEUR'},
+    //        { data: 'ForexBuyingGBP' },
+    //        { data: 'ForexBuyingCNY' },
+    //        { data: 'ForexSellingUSD' },
+    //        { data: 'ForexSellingEUR' },
+    //        { data: 'ForexSellingGBP' },
+    //        { data: 'ForexSellingCNY' },
+    //        { data: 'BanknoteBuyingUSD' },
+    //        { data: 'BanknoteBuyingEUR' },
+    //        { data: 'BanknoteBuyingGBP' },
+    //        { data: 'BanknoteBuyingCNY' },
+    //        { data: 'BanknoteSellingUSD' },
+    //        { data: 'BanknoteSellingEUR' },
+    //        { data: 'BanknoteSellingGBP' },
+    //        { data: 'BanknoteSellingCNY' },
+    //],
+
+            buttons: [
+                {
+                    extend: 'excelHtml5',
+                    exportOptions: {
+                        format: {
+                            body: function (data, row, column, node) {
+                                if (typeof data !== null) {
+                                    if (data != null) {
+                                        data = $('<p>' + data + '</p>').text();
+                                        //return $.isNumeric(data.replace(',', '.')) ? data.replace(',', '.') : data;
+                                        if ($.isNumeric(data.replace(',', '.'))) {
+                                            data = data.replace('.', '').replace(',', '.');
+                                        }
+                                        else {
+                                            data = data;
+                                        }
+                                    }
+                                }
+                                return data;
+                            }
+                        }
+                    }
+                },
+                {
+                    extend: 'pdfHtml5',
+                    exportOptions: {
+                        format: {
+                            body: function (data, row, column, node) {
+                                if (typeof data !== null) {
+                                    if (data != null) {
+                                        data = $('<p>' + data + '</p>').text();
+                                        //return $.isNumeric(data.replace(',', '.')) ? data.replace(',', '.') : data;
+                                        if ($.isNumeric(data.replace(',', '.'))) {
+                                            data = data.replace('.', '').replace(',', '.');
+                                        }
+                                        else {
+                                            data = data;
+                                        }
+                                    }
+                                }
+                                return data;
+                            }
+                        }
+                    }
+                },
+                {
+                    extend: 'print',
+                    exportOptions: {
+                        format: {
+                            body: function (data, row, column, node) {
+                                if (typeof data !== null) {
+                                    if (data != null) {
+                                        data = $('<p>' + data + '</p>').text();
+                                        //return $.isNumeric(data.replace(',', '.')) ? data.replace(',', '.') : data;
+                                        if ($.isNumeric(data.replace(',', '.'))) {
+                                            data = data.replace('.', '').replace(',', '.');
+                                        }
+                                        else {
+                                            data = data;
+                                        }
+                                    }
+                                }
+                                return data;
+                            }
+                        }
+                    }
+                }
+            ],
+
+        dom: 'l<"toolbar currencyTable">Bfrtip'
+    });
+        $('#qr_export_excel').on('click', function (e) {
+        e.preventDefault();
+        currencyTable.button(0).trigger();
+    });
+
+    $('#qr_export_pdf').on('click', function (e) {
+        e.preventDefault();
+        currencyTable.button(1).trigger();
+    });
+
+    $('#qr_export_print').on('click', function (e) {
+        e.preventDefault();
+        currencyTable.button(2).trigger();
+    });
+
+    
+
+    var RowData = null;
+
+    $('#currencyTable tbody').on('mousedown', 'tr', function (e) {
+        var data = $('#currencyTable').DataTable().row(this).data();
+        if (e.button == 2) {
+            RowData = data;
+        }
+        else {
+            RowData = null;
+        }
+    });
+</script>
+<style>
+    .table {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+</style>

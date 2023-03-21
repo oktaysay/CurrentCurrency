@@ -1,0 +1,163 @@
+﻿@media print {
+    [class*="col-print-"] {
+        float: left;
+    }
+
+    body, page[size="A4"] {
+        box-shadow: 0;
+    }
+
+    #Header, #Footer {
+        display: none !important;
+    }
+
+    .row {
+        width: 100%;
+    }
+
+    @page {
+        size: portrait;
+    }
+}
+
+@page {
+    size: auto A4 portrait;
+    margin: 0px;
+    padding: 0px;
+}
+
+    [class*="col-print-"] {
+        float: left;
+    }
+.printbar {
+    width:100%;
+    float:right;
+}
+.printbar .btn {
+    background-color:#8e44ad;
+    border-color:#8e44ad;
+    color:#fff;
+}
+page[size="A4"] {
+    background: white;
+    display: block;
+    margin:1cm;
+    margin-bottom:2cm;
+}
+
+
+.col-print-1 {
+    width: 8%;
+}
+
+.col-print-2 {
+    width: 16%;
+}
+
+.col-print-3 {
+    width: 25%;
+}
+
+.col-print-4 {
+    width: 33%;
+}
+
+.col-print-5 {
+    width: 42%;
+}
+
+.col-print-6 {
+    width: 50%;
+}
+
+.col-print-7 {
+    width: 58%;
+}
+
+.col-print-8 {
+    width: 66%;
+}
+
+.col-print-9 {
+    width: 75%;
+}
+
+.col-print-10 {
+    width: 83%;
+}
+
+.col-print-11 {
+    width: 92%;
+}
+
+.col-print-12 {
+    width: 100%;
+}
+
+.ilksatir {
+    float: left;
+    width: 100%;
+    line-height: 20px;
+}
+
+
+
+.veriler {
+    border: 1px solid #000;
+    border-bottom: 0px;
+    float: left;
+    width: 100%;
+    margin-bottom:10px;
+}
+
+.aciklamalar {
+    width: 100%;
+    float: left;
+}
+
+.satirbasliklari {
+    font-weight: bold;
+    width: 100%;
+    display: block;
+}
+
+.satiraltbasliklari {
+    width: 100%;
+    display: block;
+}
+.sutunbaslik{
+    font-weight:bold;
+}
+.sutunbaslik::after {
+    content: ":";
+    float: right;
+    margin-right:5px;
+    font-weight:bold;
+}
+
+.satir {
+    border-bottom: 1px solid #000;
+    float: left;
+    width: 100%;
+    padding: 5px;
+}
+
+
+.sonsatir {
+    margin-top:10px;
+}
+
+.border-print-table {
+    border: 1px solid #000;
+}
+
+    .border-print-table tr, .border-print-table td, .border-print-table th, .table > thead > tr > th {
+        border: 1px solid #000;
+        font-size:10px;
+        padding:2px;
+    }
+    .table > thead > tr > th, .table > thead > tr > td, .table > tbody > tr > th, .table > tbody > tr > td, .table > tfoot > tr > th, .table > tfoot > tr > td
+    {
+        font-size:9px;
+        padding:2px;
+    }
